@@ -5,14 +5,14 @@ The Ellipticoin state contains all contract code and contract state for both sys
 Keys in the Ellipticoin state corresponding to contract state are constructed as follows:
 
 
-|32 bytes: Address|32 bytes: Contract Name|1-64 bytes: Contract Key|
+|32 bytes: Address|32 bytes: Contract Id|1-64 bytes: Contract Key|
 --------------------|--------------------------|-------------------
 
 #### Address
 
 Addresses are the user's [Ed25519](https://ed25519.cr.yp.to/) [public key](https://en.wikipedia.org/wiki/Key_(cryptography)). One special address is the system address at address `0x00000000000000000000000000000000`. All system contracts are deployed to under the system contracts including the `BaseToken` contract which is keeps track of user balances which are used to pay for contract deployment and executions.
 
-### Contract Name
+#### Contract ID
 
 The name of the contract encoded as as string utf8 bytes right padded with zeros for a length of 32 bytes. For example the contract named: “BaseToken” encodes to the following hex value: `0x42617365546f6b656e` that’s then right padded with 23 zeros to make it 32 bytes in length:
 
@@ -24,9 +24,9 @@ User contracts can interact with their own state with two methods `read` and `wr
  
 ### Contract code 
 
-Contract code is stored at the root contract key:
+Contract code is stored at the root of the contract id:
 
-|32 bytes: Address|32 bytes: Contract Name|1-64 bytes: Contract Key|
---------------------|--------------------------|-------------------
+|32 bytes: Address|32 bytes: Contract Id
+--------------------|--------------------------
 
 
