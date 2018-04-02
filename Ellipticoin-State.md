@@ -10,7 +10,7 @@ Keys in the Ellipticoin state corresponding to contract state are constructed as
 
 #### Address
 
-Addresses are the users' [Ed25519](https://ed25519.cr.yp.to/) [public keys](https://en.wikipedia.org/wiki/Key_(cryptography)). One special address is the system address at address `0x0000000000000000000000000000000000000000000000000000000000000000`. All system contracts are deployed to under the system contracts including the `BaseToken` contract which is keeps track of user balances which are used to pay for contract deployment and executions.
+Addresses are the users' [Ed25519](https://ed25519.cr.yp.to/) [public keys](https://en.wikipedia.org/wiki/Key_(cryptography)). One special address is the system address at address `0x0000000000000000000000000000000000000000000000000000000000000000`. All system contracts are deployed to under the system contracts including the `BaseToken` contract which is keeps track of user balances which are used to pay for rent, contract deployment, and executions.
 
 #### Contract ID
 
