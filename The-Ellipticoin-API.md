@@ -4,7 +4,7 @@ _The Ellipticoin API runs on top of HTTP._
 
 Deploys a wasm binary contract to the specified name and address.
 
-`PUT /:address/:contract_name`
+`PUT /:address/:contract_name`  
 `Body: <WASM binary>`
 
 ### Call a state changing contract function
