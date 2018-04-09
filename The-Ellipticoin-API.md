@@ -12,7 +12,7 @@ Deploys a wasm binary contract to the specified name and address.
 `POST /:address/:contract_name`  
 `Body : <cbor hex encoded wasm rpc>`
 
-### Call to a read-only contract functions
+### Call to a read-only contract function
 
 Read-only contract functions don't update state and therefore don't need to be considered in consesus. These functions are free and should be run by edge nodes.  
 
