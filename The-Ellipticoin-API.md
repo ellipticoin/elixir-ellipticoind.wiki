@@ -16,7 +16,7 @@ Deploys a wasm binary contract to the specified name and address.
 
 Read-only contract functions don't update state and therefore don't need to be considered in consesus. These functions are free and should be run by edge nodes.  
 
-`GET /:address/:contract?<cbor hex encoded params>`
+`GET /:address/:contract?<cbor hex encoded wasm rpc>`
 
 ### Authentication
 
