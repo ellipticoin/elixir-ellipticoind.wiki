@@ -9,7 +9,7 @@ Deploys a wasm binary contract to the specified name and address.
 
 ### Call a state changing contract function
 
-`POST /:address/:contract_name`
+`POST /:address/:contract_name`  
 `Body : <cbor hex encoded wasm rpc>`
 
 ### Call to a read-only contract functions
